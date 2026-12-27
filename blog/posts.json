@@ -72,6 +72,18 @@
     "cover": "posts/img/2026-11-25-duco-connects-mcp-agents-to-governed-financial-operations.jpg"
   },
   {
+    "slug": "2026-11-25-namazu-small-shows-why-model-choice-should-follow-the-task",
+    "title": "Namazu Small shows why model choice should follow the task",
+    "date": "2026-11-25",
+    "source": {
+      "title": "",
+      "url": "https://sakana.ai/namazu-small/"
+    },
+    "tags": [],
+    "summary": "",
+    "cover": "posts/img/2026-11-25-namazu-small-shows-why-model-choice-should-follow-the-task.jpg"
+  },
+  {
     "slug": "2026-11-24-a-rag-system-should-ask-whether-its-evidence-is-enough",
     "title": "A RAG system should ask whether its evidence is enough",
     "date": "2026-11-24",
