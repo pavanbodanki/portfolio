@@ -60,6 +60,18 @@
     "cover": "posts/img/2026-11-25-agent-teams-need-to-justify-the-cost-of-coordination.jpg"
   },
   {
+    "slug": "2026-11-25-duco-connects-mcp-agents-to-governed-financial-operations",
+    "title": "Duco connects MCP agents to governed financial operations",
+    "date": "2026-11-25",
+    "source": {
+      "title": "",
+      "url": "https://du.co/duco-mcp-server-brings-agentic-operations-for-post-trade-into-production/"
+    },
+    "tags": [],
+    "summary": "",
+    "cover": "posts/img/2026-11-25-duco-connects-mcp-agents-to-governed-financial-operations.jpg"
+  },
+  {
     "slug": "2026-11-24-a-rag-system-should-ask-whether-its-evidence-is-enough",
     "title": "A RAG system should ask whether its evidence is enough",
     "date": "2026-11-24",
