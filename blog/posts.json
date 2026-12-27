@@ -36,6 +36,18 @@
     "cover": "posts/img/2026-11-26-a-small-swarm-can-learn-to-communicate-but-the-baseline-still-matters.jpg"
   },
   {
+    "slug": "2026-11-26-mixture-of-loops-asks-what-a-transformer-should-carry-into-its-next-pa",
+    "title": "Mixture-of-Loops asks what a Transformer should carry into its next pass",
+    "date": "2026-11-26",
+    "source": {
+      "title": "",
+      "url": "https://arxiv.org/abs/2611.34923"
+    },
+    "tags": [],
+    "summary": "",
+    "cover": "posts/img/2026-11-26-mixture-of-loops-asks-what-a-transformer-should-carry-into-its-next-pa.jpg"
+  },
+  {
     "slug": "2026-12-25-a-successful-rag-answer-does-not-establish-reliability",
     "title": "A successful RAG answer does not establish reliability",
     "date": "2026-11-25",
