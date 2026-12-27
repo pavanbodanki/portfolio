@@ -24,6 +24,18 @@
     "cover": "posts/img/2026-11-25-historical-retrieval-makes-the-timing-of-evidence-part-of-evaluation.jpg"
   },
   {
+    "slug": "2026-11-25-sd-cache-studies-what-a-model-can-retain-in-limited-working-memory",
+    "title": "SD-Cache studies what a model can retain in limited working memory",
+    "date": "2026-11-25",
+    "source": {
+      "title": "",
+      "url": "https://arxiv.org/abs/2611.31265"
+    },
+    "tags": [],
+    "summary": "",
+    "cover": "posts/img/2026-11-25-sd-cache-studies-what-a-model-can-retain-in-limited-working-memory.jpg"
+  },
+  {
     "slug": "2026-11-24-a-rag-system-should-ask-whether-its-evidence-is-enough",
     "title": "A RAG system should ask whether its evidence is enough",
     "date": "2026-11-24",
