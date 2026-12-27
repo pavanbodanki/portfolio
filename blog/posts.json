@@ -24,6 +24,18 @@
     "cover": "posts/img/2026-11-26-reliable-agent-training-starts-with-checking-the-answers-we-imitate.jpg"
   },
   {
+    "slug": "2026-11-26-a-small-swarm-can-learn-to-communicate-but-the-baseline-still-matters",
+    "title": "A small swarm can learn to communicate, but the baseline still matters",
+    "date": "2026-11-26",
+    "source": {
+      "title": "",
+      "url": "https://huggingface.co/blog/training-swarms"
+    },
+    "tags": [],
+    "summary": "",
+    "cover": "posts/img/2026-11-26-a-small-swarm-can-learn-to-communicate-but-the-baseline-still-matters.jpg"
+  },
+  {
     "slug": "2026-12-25-a-successful-rag-answer-does-not-establish-reliability",
     "title": "A successful RAG answer does not establish reliability",
     "date": "2026-11-25",
