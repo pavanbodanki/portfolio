@@ -12,6 +12,18 @@
     "cover": "posts/img/2026-12-25-a-successful-rag-answer-does-not-establish-reliability.jpg"
   },
   {
+    "slug": "2026-11-25-historical-retrieval-makes-the-timing-of-evidence-part-of-evaluation",
+    "title": "Historical retrieval makes the timing of evidence part of evaluation",
+    "date": "2026-11-25",
+    "source": {
+      "title": "",
+      "url": "https://www.perplexity.ai/en-GB/hub/blog/freeze-the-web-with-perplexity-time-machine"
+    },
+    "tags": [],
+    "summary": "",
+    "cover": "posts/img/2026-11-25-historical-retrieval-makes-the-timing-of-evidence-part-of-evaluation.jpg"
+  },
+  {
     "slug": "2026-11-24-a-rag-system-should-ask-whether-its-evidence-is-enough",
     "title": "A RAG system should ask whether its evidence is enough",
     "date": "2026-11-24",
