@@ -12,6 +12,18 @@
     "cover": "posts/img/2026-11-26-agent-team-reliability-includes-getting-the-message-to-the-right-place.jpg"
   },
   {
+    "slug": "2026-11-26-reliable-agent-training-starts-with-checking-the-answers-we-imitate",
+    "title": "Reliable agent training starts with checking the answers we imitate",
+    "date": "2026-11-26",
+    "source": {
+      "title": "",
+      "url": "https://arxiv.org/abs/2611.34341"
+    },
+    "tags": [],
+    "summary": "",
+    "cover": "posts/img/2026-11-26-reliable-agent-training-starts-with-checking-the-answers-we-imitate.jpg"
+  },
+  {
     "slug": "2026-12-25-a-successful-rag-answer-does-not-establish-reliability",
     "title": "A successful RAG answer does not establish reliability",
     "date": "2026-11-25",
