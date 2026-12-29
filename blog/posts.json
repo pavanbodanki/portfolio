@@ -24,6 +24,18 @@
     "cover": "posts/img/2026-11-29-an-operational-ai-assistant-still-needs-to-show-where-its-recommendati.jpg"
   },
   {
+    "slug": "2026-11-29-unity-mcp-makes-runtime-exposure-an-explicit-build-choice",
+    "title": "Unity-MCP makes runtime exposure an explicit build choice",
+    "date": "2026-11-29",
+    "source": {
+      "title": "",
+      "url": "https://github.com/IvanMurzak/Unity-MCP/releases/tag/1.17.0"
+    },
+    "tags": [],
+    "summary": "",
+    "cover": "posts/img/2026-11-29-unity-mcp-makes-runtime-exposure-an-explicit-build-choice.jpg"
+  },
+  {
     "slug": "2026-11-28-healthcare-agent-architectures-need-evidence-for-privacy-and-scale",
     "title": "Healthcare agent architectures need evidence for privacy and scale",
     "date": "2026-11-28",
