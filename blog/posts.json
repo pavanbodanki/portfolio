@@ -12,6 +12,18 @@
     "cover": "posts/img/2026-11-28-healthcare-agent-architectures-need-evidence-for-privacy-and-scale.jpg"
   },
   {
+    "slug": "2026-11-28-qgformer-uses-the-question-to-filter-a-temporal-knowledge-graph",
+    "title": "QGformer uses the question to filter a temporal knowledge graph",
+    "date": "2026-11-28",
+    "source": {
+      "title": "",
+      "url": "https://link.springer.com/article/10.1007/s10844-026-01099-8"
+    },
+    "tags": [],
+    "summary": "",
+    "cover": "posts/img/2026-11-28-qgformer-uses-the-question-to-filter-a-temporal-knowledge-graph.jpg"
+  },
+  {
     "slug": "2026-11-27-mcp-reference-server-updates-show-why-tool-implementations-need-their",
     "title": "MCP reference-server updates show why tool implementations need their own review",
     "date": "2026-11-27",
